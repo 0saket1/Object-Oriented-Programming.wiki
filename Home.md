@@ -8,7 +8,7 @@ An object, in object-oriented programming (OOP), is an abstract data type create
 
 ![](https://i.imgur.com/ftoMsM5.jpg)
 
-Image Source : Udacity
+
 
 ***
 
@@ -44,3 +44,7 @@ What is class ?
 ![](https://i.imgur.com/Sn47jfm.jpg)
 
 ![](https://i.imgur.com/9551rzR.jpg)
+
+[C++ Classes and Objects](https://www.w3schools.com/cpp/cpp_classes.asp)
+
+Source : Udacity, w3school.
