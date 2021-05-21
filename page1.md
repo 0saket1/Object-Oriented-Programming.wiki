@@ -1,9 +1,4 @@
 
-## Must Know Computer Science & Programming Language fundamentals
-
-* [Interpreted vs Compiled Programming Languages: What's the Difference?](https://www.freecodecamp.org/news/compiled-versus-interpreted-languages/)
-* [Just in Time Compilation Explained](https://www.freecodecamp.org/news/just-in-time-compilation-explained/)
-* [What is the Difference Between Coding and Programming?](https://www.freecodecamp.org/news/difference-between-coding-and-programming/)
 
 
 ## Introduction to Programming Paradigms
