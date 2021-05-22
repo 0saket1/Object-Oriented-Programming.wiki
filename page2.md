@@ -3,8 +3,10 @@
 * [Map of Computer Science](https://www.youtube.com/watch?v=SzJ46YA_RaA&list=PLkZYeFmDuaN0TsZiKqEjRDTRqzb4uad7C&index=2)
 * [How does the internet work? - video series ](https://roadmap.sh/guides/what-is-internet)
 * [How Does the Internet Work?](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
-
-
+* [The Absolute Minimum Every Software Developer Absolutely, Positively Must Know About Unicode and Character Sets (No Excuses!)](https://www.joelonsoftware.com/2003/10/08/the-absolute-minimum-every-software-developer-absolutely-positively-must-know-about-unicode-and-character-sets-no-excuses/)
+   > * [Characters in a computer - ASCII Tutorial (1/3)](https://www.youtube.com/watch?v=B1Sf1IhA0j4)
+   > * [Characters in a computer - Unicode Tutorial (UTF-32 & UTF-16)(2/3)](https://www.youtube.com/watch?v=-oYfv794R9s)
+   > * [Characters in a computer - Unicode Tutorial UTF-8 (3/3)](https://www.youtube.com/watch?v=vLBtrd9Ar28&list=PLkZYeFmDuaN0TsZiKqEjRDTRqzb4uad7C&index=7)
 ***
 
 
